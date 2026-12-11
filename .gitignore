@@ -18,6 +18,7 @@ test_hashtable
 #code editor files
 .idea
 .vscode
+.DS_Store
 
 
 # Linker output
